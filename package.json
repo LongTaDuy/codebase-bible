@@ -1,0 +1,34 @@
+{
+  "name": "repo-bible",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RAG-powered repository intelligence for developer onboarding",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n client,server -c blue,green \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:server": "npm run dev --workspace=server",
+    "build": "npm run build --workspace=client",
+    "start": "npm run start --workspace=server",
+    "test:chunk": "npm run test:chunk --workspace=server",
+    "test:index": "npm run test:index --workspace=server",
+    "test:retrieve": "npm run test:retrieve --workspace=server",
+    "test:llm": "npm run test:llm --workspace=server",
+    "test:chat": "npm run test:chat --workspace=server",
+    "test:docs": "npm run test:docs --workspace=server",
+    "test:e2e": "node server/scripts/e2e-qa.mjs",
+    "test:qa": "npm run test:qa --workspace=server",
+    "test:sanitize": "npm run test:sanitize --workspace=server",
+    "test:chroma": "npm run test:chroma --workspace=server",
+    "test:ibm-fallback": "node server/scripts/ibm-fallback-qa.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}

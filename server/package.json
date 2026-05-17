@@ -1,0 +1,25 @@
+{
+  "name": "@repo-bible/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test:chunk": "node scripts/chunk-smoke.mjs",
+    "test:chroma": "node scripts/chroma-smoke.mjs",
+    "test:index": "node scripts/index-smoke.mjs",
+    "test:retrieve": "node scripts/retrieve-smoke.mjs",
+    "test:llm": "node scripts/llm-smoke.mjs",
+    "test:chat": "node scripts/chat-smoke.mjs",
+    "test:docs": "node scripts/docs-smoke.mjs",
+    "test:e2e": "node scripts/e2e-qa.mjs",
+    "test:qa": "node scripts/qa-mvp.mjs",
+    "test:sanitize": "node scripts/test-sanitize.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

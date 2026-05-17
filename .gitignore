@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+client/dist/
+
+# Local data & databases (root data/ only — not client/src/data/)
+/data/
+server/data/
+*.sqlite
+*.db
+
+# Generated documentation (may contain private repo content)
+generated-docs/
+server/generated-docs/
+
+# Logs
+logs/
+*.log
+
+# Tooling / OS
+.vite/
+.DS_Store
+Thumbs.db
+
+# Optional local Chroma / vector data
+chroma-data/
